@@ -53,7 +53,7 @@ let mixer = null
 
 // Load Fox with animations
 gltfLoader.load(
-    '/models/Fox/glTF/Fox.gltf',
+    './models/Fox/glTF/Fox.gltf',
     (gltf) => {
         // Scale and add to scene
         gltf.scene.scale.set(0.025, 0.025, 0.025)
